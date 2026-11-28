@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-28T01:16:40.375Z",
+  "generatedAt": "2026-11-28T23:30:14.032Z",
   "ranking": [
     {
       "slug": "a811020ff2c8b447",
-      "count": 81
+      "count": 82
     },
     {
       "slug": "f341e4981272c44c",
-      "count": 30
+      "count": 31
     },
     {
       "slug": "article_c37c55c774bf",
-      "count": 26
+      "count": 27
     },
     {
       "slug": "article_d28e6b1b2974",
-      "count": 24
+      "count": 25
     },
     {
       "slug": "90bf158e035849c0",
@@ -186,6 +186,10 @@
       "count": 6
     },
     {
+      "slug": "article_16eecbf2f0f2",
+      "count": 6
+    },
+    {
       "slug": "fe9c5733bca8337f",
       "count": 5
     },
@@ -195,10 +199,6 @@
     },
     {
       "slug": "doujinshi-work-11",
-      "count": 5
-    },
-    {
-      "slug": "f5328543da70f0f3",
       "count": 5
     }
   ]
