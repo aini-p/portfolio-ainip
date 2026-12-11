@@ -1,7 +1,143 @@
 {
   "directory": "welcome",
-  "updated_at": 1794598762,
+  "updated_at": 1796976914,
   "images": [
+    {
+      "image_id": "img_7267a5843843",
+      "file": "img_7267a5843843.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC001",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_615d0d802489",
+      "file": "img_615d0d802489.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC001",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_38df82fd8454",
+      "file": "img_38df82fd8454.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC001",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_be886ea16eb8",
+      "file": "img_be886ea16eb8.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC001",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_6ef5bc813e49",
+      "file": "img_6ef5bc813e49.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC002",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_c119e6203521",
+      "file": "img_c119e6203521.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC002",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_e5626fbe07c2",
+      "file": "img_e5626fbe07c2.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC002",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_755b370e87b0",
+      "file": "img_755b370e87b0.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "おーい",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC002",
+          "en": ""
+        }
+      ]
+    },
     {
       "image_id": "img_6a42a7b33694",
       "file": "img_6a42a7b33694.webp",
@@ -4151,6 +4287,91 @@
       ]
     },
     {
+      "image_id": "img_d79079a3daab",
+      "file": "img_d79079a3daab.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "優しいほほえみ",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_6aace3b5306e",
+      "file": "img_6aace3b5306e.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "大笑い",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_5bf8149afb97",
+      "file": "img_5bf8149afb97.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "古都吹寿子",
+          "en": "Hisako Kotobuki"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_b513d2ba65de",
+      "file": "img_b513d2ba65de.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "古都吹寿子",
+          "en": "Hisako Kotobuki"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_1e28876ff786",
+      "file": "img_1e28876ff786.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "古都吹寿子",
+          "en": "Hisako Kotobuki"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
       "image_id": "img_6ba65f6a6e75",
       "file": "img_6ba65f6a6e75.webp",
       "layer": "コンテンツ（健全）",
@@ -6021,6 +6242,91 @@
       ]
     },
     {
+      "image_id": "img_af7263c1edc2",
+      "file": "img_af7263c1edc2.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "照井有栖",
+          "en": "Alice Terui"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_57ee500ac26f",
+      "file": "img_57ee500ac26f.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "大笑い",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_56df1bafe58d",
+      "file": "img_56df1bafe58d.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "無表情",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_78c9c85bbf31",
+      "file": "img_78c9c85bbf31.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "照井有栖",
+          "en": "Alice Terui"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_9f69ff12fbe9",
+      "file": "img_9f69ff12fbe9.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "笑顔でウインク",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
       "image_id": "img_acdad6e12b7e",
       "file": "img_acdad6e12b7e.webp",
       "layer": "コンテンツ（健全）",
@@ -6786,6 +7092,57 @@
       ]
     },
     {
+      "image_id": "img_fb46f0de01b7",
+      "file": "img_fb46f0de01b7.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "笑顔でウインク",
+          "en": ""
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_6b7ccd8240e6",
+      "file": "img_6b7ccd8240e6.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "陸奥こまろ",
+          "en": "Komaro Mutsu"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
+      "image_id": "img_6f4806e2fb9d",
+      "file": "img_6f4806e2fb9d.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "陸奥こまろ",
+          "en": "Komaro Mutsu"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "SC007",
+          "en": ""
+        }
+      ]
+    },
+    {
       "image_id": "img_a9e7a768b91c",
       "file": "img_a9e7a768b91c.webp",
       "layer": "コンテンツ（健全）",
@@ -7224,6 +7581,23 @@
         {
           "ja": "五等分の花嫁",
           "en": "The Quintessential Quintuplets"
+        }
+      ]
+    },
+    {
+      "image_id": "img_db9bfea36bf1",
+      "file": "img_db9bfea36bf1.webp",
+      "layer": "コンテンツ（健全）",
+      "characters": [
+        {
+          "ja": "照井有栖",
+          "en": "Alice Terui"
+        }
+      ],
+      "work_titles": [
+        {
+          "ja": "ようこそ",
+          "en": ""
         }
       ]
     }
