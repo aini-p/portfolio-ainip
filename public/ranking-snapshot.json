@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T00:00:51.358Z",
+  "generatedAt": "2026-12-09T03:30:40.062Z",
   "ranking": [
     {
       "slug": "a811020ff2c8b447",
-      "count": 83
+      "count": 84
     },
     {
       "slug": "f341e4981272c44c",
@@ -11,7 +11,7 @@
     },
     {
       "slug": "article_d28e6b1b2974",
-      "count": 29
+      "count": 30
     },
     {
       "slug": "article_c37c55c774bf",
@@ -35,7 +35,7 @@
     },
     {
       "slug": "article_3c87e99c81d1",
-      "count": 14
+      "count": 15
     },
     {
       "slug": "article_199105d71ea6",
@@ -72,6 +72,10 @@
     {
       "slug": "article_db67e381834f",
       "count": 10
+    },
+    {
+      "slug": "b340ae499187716e",
+      "count": 9
     },
     {
       "slug": "bdba9050dd23bdd6",
@@ -114,10 +118,6 @@
       "count": 8
     },
     {
-      "slug": "b340ae499187716e",
-      "count": 8
-    },
-    {
       "slug": "article_0c14a358a2b0",
       "count": 8
     },
@@ -127,6 +127,10 @@
     },
     {
       "slug": "article_24e144c23b96",
+      "count": 8
+    },
+    {
+      "slug": "article_d1e1abb5ad84",
       "count": 8
     },
     {
@@ -143,10 +147,6 @@
     },
     {
       "slug": "article_5d2f6d371335",
-      "count": 7
-    },
-    {
-      "slug": "article_d1e1abb5ad84",
       "count": 7
     },
     {
