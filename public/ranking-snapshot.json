@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:55:09.649Z",
+  "generatedAt": "2026-12-19T21:01:27.067Z",
   "ranking": [
     {
       "slug": "a811020ff2c8b447",
@@ -182,6 +182,10 @@
       "count": 6
     },
     {
+      "slug": "article_e05b0df4391a",
+      "count": 6
+    },
+    {
       "slug": "article_ef13f0e53806",
       "count": 6
     },
@@ -195,10 +199,6 @@
     },
     {
       "slug": "fe9c5733bca8337f",
-      "count": 5
-    },
-    {
-      "slug": "9ee24166b21a9341",
       "count": 5
     }
   ]
