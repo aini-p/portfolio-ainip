@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:32:34.541Z",
+  "generatedAt": "2026-12-19T21:01:27.067Z",
   "ranking": [
     {
       "slug": "a811020ff2c8b447",
@@ -38,15 +38,15 @@
       "count": 15
     },
     {
+      "slug": "article_d9d3765fb1f5",
+      "count": 13
+    },
+    {
       "slug": "doujinshi-article_234e41b65865",
       "count": 13
     },
     {
       "slug": "article_199105d71ea6",
-      "count": 12
-    },
-    {
-      "slug": "article_d9d3765fb1f5",
       "count": 12
     },
     {
@@ -134,6 +134,10 @@
       "count": 8
     },
     {
+      "slug": "article_cf7f47585467",
+      "count": 8
+    },
+    {
       "slug": "doujinshi-work-4",
       "count": 7
     },
@@ -143,6 +147,10 @@
     },
     {
       "slug": "e64fe9b61e7e131a",
+      "count": 7
+    },
+    {
+      "slug": "f0af6d8efc3c33b4",
       "count": 7
     },
     {
@@ -166,15 +174,15 @@
       "count": 6
     },
     {
-      "slug": "f0af6d8efc3c33b4",
-      "count": 6
-    },
-    {
       "slug": "article_3b0fcac4ee73",
       "count": 6
     },
     {
       "slug": "doujinshi-article_76244724ffd4",
+      "count": 6
+    },
+    {
+      "slug": "article_e05b0df4391a",
       "count": 6
     },
     {
@@ -191,14 +199,6 @@
     },
     {
       "slug": "fe9c5733bca8337f",
-      "count": 5
-    },
-    {
-      "slug": "9ee24166b21a9341",
-      "count": 5
-    },
-    {
-      "slug": "doujinshi-work-11",
       "count": 5
     }
   ]
