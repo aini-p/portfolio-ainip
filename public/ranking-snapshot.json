@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T22:52:01.284Z",
+  "generatedAt": "2026-12-26T21:34:14.615Z",
   "ranking": [
     {
       "slug": "a811020ff2c8b447",
-      "count": 84
+      "count": 86
     },
     {
       "slug": "f341e4981272c44c",
@@ -74,6 +74,10 @@
       "count": 10
     },
     {
+      "slug": "doujinshi-article_67b18a9ddfc8",
+      "count": 10
+    },
+    {
       "slug": "b340ae499187716e",
       "count": 9
     },
@@ -102,11 +106,11 @@
       "count": 9
     },
     {
-      "slug": "doujinshi-article_67b18a9ddfc8",
+      "slug": "article_c61a41591f54",
       "count": 9
     },
     {
-      "slug": "article_c61a41591f54",
+      "slug": "article_ed8218e0e36b",
       "count": 9
     },
     {
@@ -195,10 +199,6 @@
     },
     {
       "slug": "article_e54e89957d67",
-      "count": 6
-    },
-    {
-      "slug": "article_e63d3e438693",
       "count": 6
     }
   ]
