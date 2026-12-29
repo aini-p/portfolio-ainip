@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-29T01:38:34.301Z",
+  "generatedAt": "2026-12-29T23:17:38.410Z",
   "ranking": [
     {
       "slug": "a811020ff2c8b447",
       "count": 86
     },
     {
-      "slug": "f341e4981272c44c",
-      "count": 31
+      "slug": "article_d28e6b1b2974",
+      "count": 32
     },
     {
-      "slug": "article_d28e6b1b2974",
-      "count": 30
+      "slug": "f341e4981272c44c",
+      "count": 31
     },
     {
       "slug": "article_c37c55c774bf",
@@ -35,11 +35,11 @@
     },
     {
       "slug": "article_3c87e99c81d1",
-      "count": 15
+      "count": 16
     },
     {
       "slug": "article_d9d3765fb1f5",
-      "count": 13
+      "count": 14
     },
     {
       "slug": "doujinshi-article_234e41b65865",
@@ -78,6 +78,10 @@
       "count": 10
     },
     {
+      "slug": "article_cf7f47585467",
+      "count": 10
+    },
+    {
       "slug": "article_ed8218e0e36b",
       "count": 10
     },
@@ -110,11 +114,11 @@
       "count": 9
     },
     {
-      "slug": "article_c61a41591f54",
+      "slug": "article_24e144c23b96",
       "count": 9
     },
     {
-      "slug": "article_cf7f47585467",
+      "slug": "article_c61a41591f54",
       "count": 9
     },
     {
@@ -131,10 +135,6 @@
     },
     {
       "slug": "article_28563e3c2b9c",
-      "count": 8
-    },
-    {
-      "slug": "article_24e144c23b96",
       "count": 8
     },
     {
