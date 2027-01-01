@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-22T22:52:01.284Z",
+  "generatedAt": "2026-12-31T23:18:46.638Z",
   "ranking": [
     {
       "slug": "a811020ff2c8b447",
-      "count": 84
+      "count": 86
+    },
+    {
+      "slug": "article_d28e6b1b2974",
+      "count": 32
     },
     {
       "slug": "f341e4981272c44c",
       "count": 31
-    },
-    {
-      "slug": "article_d28e6b1b2974",
-      "count": 30
     },
     {
       "slug": "article_c37c55c774bf",
@@ -27,7 +27,7 @@
     },
     {
       "slug": "2d59ec612833afc2",
-      "count": 18
+      "count": 19
     },
     {
       "slug": "article_730ad0a6b6fa",
@@ -35,11 +35,11 @@
     },
     {
       "slug": "article_3c87e99c81d1",
-      "count": 15
+      "count": 16
     },
     {
       "slug": "article_d9d3765fb1f5",
-      "count": 13
+      "count": 15
     },
     {
       "slug": "doujinshi-article_234e41b65865",
@@ -74,6 +74,18 @@
       "count": 10
     },
     {
+      "slug": "doujinshi-article_67b18a9ddfc8",
+      "count": 10
+    },
+    {
+      "slug": "article_cf7f47585467",
+      "count": 10
+    },
+    {
+      "slug": "article_ed8218e0e36b",
+      "count": 10
+    },
+    {
       "slug": "b340ae499187716e",
       "count": 9
     },
@@ -102,7 +114,11 @@
       "count": 9
     },
     {
-      "slug": "doujinshi-article_67b18a9ddfc8",
+      "slug": "article_0c14a358a2b0",
+      "count": 9
+    },
+    {
+      "slug": "article_24e144c23b96",
       "count": 9
     },
     {
@@ -118,23 +134,11 @@
       "count": 8
     },
     {
-      "slug": "article_0c14a358a2b0",
-      "count": 8
-    },
-    {
       "slug": "article_28563e3c2b9c",
       "count": 8
     },
     {
-      "slug": "article_24e144c23b96",
-      "count": 8
-    },
-    {
       "slug": "article_d1e1abb5ad84",
-      "count": 8
-    },
-    {
-      "slug": "article_cf7f47585467",
       "count": 8
     },
     {
@@ -159,6 +163,10 @@
     },
     {
       "slug": "article_16eecbf2f0f2",
+      "count": 7
+    },
+    {
+      "slug": "article_fbc43c6bbaf6",
       "count": 7
     },
     {
@@ -191,14 +199,6 @@
     },
     {
       "slug": "article_a786154ada36",
-      "count": 6
-    },
-    {
-      "slug": "article_e54e89957d67",
-      "count": 6
-    },
-    {
-      "slug": "article_e63d3e438693",
       "count": 6
     }
   ]
